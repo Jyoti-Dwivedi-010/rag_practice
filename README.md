@@ -100,12 +100,18 @@ passage must contain, and 4 unanswerable. Results from 6 Dec 2026 (GPU backend, 
 | hit@5 | 1.00 | 1.00 |
 | MRR | 0.79 | 0.92 |
 | refused by the score gate alone (4 unanswerable) | 0.25 | 0.25 |
-| retrieval p50 | 36 ms | 97 ms |
+| unanswerable questions that ended NOT_FOUND (with LLM) | 1.00 | 1.00 |
+| answerable questions wrongly refused (with LLM) | 0.08 (1 of 12) | 0.00 |
+| retrieval p50 | 36–46 ms | 97–111 ms |
 
-Hybrid puts the right passage first more often, at about 60 ms extra per query. The score gate
-only stops clearly off-topic questions: near-topic unanswerable questions (salary, revenue) score
-0.16–0.22, higher than one answerable question (0.18), so no single threshold separates them, and
-the LLM's own "not answerable" decision does that work. See `docs/FAILED_ATTEMPTS.md`.
+Hybrid puts the right passage first more often, at about 60 ms extra per query. It also avoids a
+wrong refusal: for "What are the possible release readiness decisions?" dense retrieval's best
+passage scored 0.04, under the 0.05 gate, so the app said "not found"; hybrid found a passage
+scoring 0.18 and answered. The score gate only stops clearly off-topic questions: near-topic
+unanswerable questions (salary, revenue) score 0.16–0.22, higher than one answerable question
+(0.18), so no single threshold separates them. qwen3.8's own "not answerable" decision caught all
+three. See `docs/FAILED_ATTEMPTS.md`. The golden set is small (16 questions) and AI-written, so
+treat these as a smoke test, not a benchmark.
 
 ## Tests and lint
 
