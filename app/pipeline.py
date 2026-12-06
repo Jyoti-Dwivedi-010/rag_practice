@@ -60,7 +60,7 @@ def answer_question(req: QueryRequest, retriever, llm=generate) -> QueryResponse
                     status, reason = "PARTIAL", "no_citations"
 
     if status == "NOT_FOUND":
-        answer = "Not found in the documents."
+        answer = "I could not find this in the uploaded documents."
     latency["total_ms"] = (time.perf_counter() - t0) * 1000
     latency = {k: round(v, 1) for k, v in latency.items()}
 
