@@ -18,6 +18,8 @@ from app.llm import extractive_answer, generate, label_sources
 from app.schemas import QueryRequest, QueryResponse
 from app.validate import check_citations, evidence_gate
 
+NOT_FOUND_MESSAGE = "I could not find this in the uploaded documents."
+
 
 def answer_question(req: QueryRequest, retriever, llm=generate) -> QueryResponse:
     query_id = uuid.uuid4().hex[:12]
@@ -60,7 +62,7 @@ def answer_question(req: QueryRequest, retriever, llm=generate) -> QueryResponse
                     status, reason = "PARTIAL", "no_citations"
 
     if status == "NOT_FOUND":
-        answer = "I could not find this in the uploaded documents."
+        answer = NOT_FOUND_MESSAGE
     latency["total_ms"] = (time.perf_counter() - t0) * 1000
     latency = {k: round(v, 1) for k, v in latency.items()}
 

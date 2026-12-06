@@ -5,7 +5,7 @@ from fastapi.testclient import TestClient
 
 from app.api import app, get_retriever
 from app.config import settings
-from app.pipeline import answer_question
+from app.pipeline import NOT_FOUND_MESSAGE, answer_question
 from app.retrieval import Retriever
 from app.schemas import Chunk, Hit, LLMAnswer, QueryRequest
 
@@ -58,7 +58,7 @@ def test_low_score_is_not_found_and_llm_is_not_called():
 
 def test_llm_saying_no_support_is_not_found():
     res = answer_question(REQ, FakeRetriever(5.0), llm=fake_llm([], answerable=False))
-    assert res.status == "NOT_FOUND" and res.answer == "Not found in the documents."
+    assert res.status == "NOT_FOUND" and res.answer == NOT_FOUND_MESSAGE
 
 
 def test_llm_failure_falls_back_to_quoting_evidence():
