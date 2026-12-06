@@ -1,0 +1,18 @@
+# Base install: runs everywhere (CI, Docker, free cloud) with the CPU model backend.
+# On a GPU server also install requirements-gpu.txt.
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.15.0
+python-multipart==0.0.32
+streamlit==1.65.0
+pandas==2.3.3
+numpy==2.2.6
+pymupdf==1.28.2
+python-docx==1.2.0
+rank-bm25==0.2.2
+fastembed==0.9.1
+openai==3.65.0
+httpx==0.29.0
+pytest==9.2.0
+ruff==0.17.6

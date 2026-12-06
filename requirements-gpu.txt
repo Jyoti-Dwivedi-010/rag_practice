@@ -1,0 +1,6 @@
+# GPU backend (sentence-transformers on CUDA). This server's driver supports CUDA 12.4.
+#   pip install -r requirements.txt
+#   pip install -r requirements-gpu.txt --extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+sentence-transformers==6.3.0
+transformers==5.20.2

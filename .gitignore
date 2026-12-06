@@ -1,0 +1,15 @@
+# secrets: never commit
+.env
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# data, indexes, models and logs stay on the machine (documents may be confidential)
+data/
+eval/results.csv
+*.sqlite
+*.log

@@ -1,0 +1,16 @@
+{"id": "q01", "question": "What time is the code freeze in the IIT Gandhinagar hackathon?", "answerable": true, "expected_doc": "UseCase", "must_contain": "code freeze"}
+{"id": "q02", "question": "Which vector store is the primary option for the knowledge assistant?", "answerable": true, "expected_doc": "Enterprise_Knowledge", "must_contain": "ChromaDB"}
+{"id": "q03", "question": "What does FR-15 require?", "answerable": true, "expected_doc": "SDLC", "must_contain": "FR-15"}
+{"id": "q04", "question": "Which datasets are suggested for the AI recruiter use case?", "answerable": true, "expected_doc": "AgenticAI", "must_contain": "huggingface"}
+{"id": "q05", "question": "What are the possible release readiness decisions?", "answerable": true, "expected_doc": "SDLC", "must_contain": "CONDITIONAL"}
+{"id": "q06", "question": "Where is the AI Engineer job located?", "answerable": true, "expected_doc": "JD", "must_contain": "PAN India"}
+{"id": "q07", "question": "What Python skills does the AI Engineer role require?", "answerable": true, "expected_doc": "JD", "must_contain": "type hints"}
+{"id": "q08", "question": "Which source is the primary dataset for the Enron use case?", "answerable": true, "expected_doc": "Enron", "must_contain": "CMU"}
+{"id": "q09", "question": "How many AI-generated mathematical manuscripts were released?", "answerable": true, "expected_doc": "Mathematics", "must_contain": "722"}
+{"id": "q10", "question": "Which Kaggle dataset is the source for autonomous customer support?", "answerable": true, "expected_doc": "AgenticAI", "must_contain": "transactional-ecommerce"}
+{"id": "q11", "question": "What retrieval configurations should be compared in the knowledge assistant experiment?", "answerable": true, "expected_doc": "Enterprise_Knowledge", "must_contain": "Hybrid retrieval"}
+{"id": "q12", "question": "What happens if a question about the annual reports cannot be answered from them?", "answerable": true, "expected_doc": "IT_Companies", "must_contain": "not found"}
+{"id": "q13", "question": "What is the salary for the AI Engineer role?", "answerable": false}
+{"id": "q14", "question": "What was HCLTech's total revenue in FY2025?", "answerable": false}
+{"id": "q15", "question": "Who won the IIT Gandhinagar hackathon?", "answerable": false}
+{"id": "q16", "question": "What is the capital of Australia?", "answerable": false}
